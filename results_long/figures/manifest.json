@@ -1,0 +1,107 @@
+{
+  "rmse_vs_data.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv",
+    "filter": "d=32, mean±std по seed"
+  },
+  "nll_vs_data.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv",
+    "filter": "d=32, mean±std по seed"
+  },
+  "cov95_vs_data.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv",
+    "filter": "d=32, mean±std по seed"
+  },
+  "variance_decomposition.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv",
+    "filter": "method=bayes, d=32"
+  },
+  "error_vs_uncertainty.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/predictions_<scenario>_ref.csv"
+  },
+  "calibration.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/predictions_<scenario>_ref.csv"
+  },
+  "learning_curves.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/training_logs.csv",
+    "filter": "d=32, seed=0"
+  },
+  "scenarios_metrics.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv",
+    "filter": "d=32, доля данных 1, mean±std по seed"
+  },
+  "scenarios_variance_bias.png": {
+    "config": "config.json",
+    "runs": "tables/runs.csv (run_id -> weights/<run_id>_*.pt/npz)",
+    "reference": {
+      "d": 32,
+      "alpha": 1.0,
+      "seed": 0,
+      "frac": 1.0
+    },
+    "table": "tables/runs.csv и tables/predictions_<scenario>_ref.csv"
+  }
+}

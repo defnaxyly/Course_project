@@ -1,0 +1,68 @@
+{
+  "config": "configs/holdouts.json",
+  "data": "data/ENB2012_data.xlsx",
+  "synthetic": false,
+  "out": "results_holdouts",
+  "seeds": 5,
+  "epochs": 200,
+  "patience": 20,
+  "batch": 32,
+  "lr": 0.001,
+  "fracs": [
+    1.0
+  ],
+  "dims": [
+    32
+  ],
+  "alphas": [
+    0.01,
+    1.0,
+    100.0
+  ],
+  "transfer": [
+    "X7:max",
+    "X7:min",
+    "X6:5",
+    "X1:min",
+    "X1:max",
+    "X5:max"
+  ],
+  "ref_d": 32,
+  "ref_alpha": 1.0,
+  "summary_only": false,
+  "plots_only": false,
+  "split_seed": 42,
+  "bias_prior_precision": 1e-06,
+  "ridge_grid": [
+    0.0001,
+    0.00031622776601683794,
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1,
+    0.31622776601683794,
+    1.0,
+    3.1622776601683795,
+    10.0,
+    31.622776601683793,
+    100.0,
+    316.22776601683796,
+    1000.0
+  ],
+  "torch": "2.14.1+cpu",
+  "numpy": "2.4.1",
+  "pandas": "3.0.1",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "python": "3.13.14",
+  "device": "cpu",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_threads": 1,
+  "lr_schedule": "constant (scheduler is not used)",
+  "updates": "per run: n_updates = epochs_run * ceil(n_train / batch), see runs.csv",
+  "noise_variance_valnoise": "bayes_valnoise: posterior mean/Sigma_w as in bayes, aleatoric part = mean squared validation residual",
+  "noise_variance": "evidence maximisation (MacKay) on train, fixed alpha; no test data",
+  "encoder": "8-64-32-d, ReLU, tanh features; head Linear(d,1)"
+}
