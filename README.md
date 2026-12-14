@@ -12,6 +12,7 @@ bayes_energy_project/
 │   ├── bayes_energy.py       данные, обучение, байесовский слой, метрики, графики
 │   ├── predict.py            применение сохранённой модели к новым зданиям
 │   ├── compare_runs.py       попарное сравнение двух прогонов
+│   ├── shift_detection.py    замечает ли модель сдвиг
 │   └── diagnose_uncertainty.py  диагностика предсказательного std и сравнение сценариев (без torch)
 ├── configs/                  конфигурации запусков
 │   ├── default.json          полный эксперимент (5 seed, 200 эпох, 3 объёма, d ∈ {16,32,64})
@@ -73,6 +74,12 @@ python src/bayes_energy.py --config configs/long.json --data data/ENB2012_data.x
 # другие классы для теста переноса (X7:min, X6:5, X1:min, X1:max, X5:max)
 python src/bayes_energy.py --config configs/holdouts.json --data data/ENB2012_data.xlsx --out results_holdouts
 python src/diagnose_uncertainty.py --results results_holdouts
+```
+
+Проверка «замечает ли модель сдвиг» (порог по валидации, доля группы выше порога, AUROC; нужны `torch` и данные):
+
+```bash
+python src/shift_detection.py --results results_holdouts --data data/ENB2012_data.xlsx
 ```
 
 Сравнение двух прогонов (парное, по `run_id`):
